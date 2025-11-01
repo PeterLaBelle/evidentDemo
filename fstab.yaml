@@ -1,4 +1,5 @@
 <<<<<<< HEAD
+<<<<<<< HEAD
 mountpoints:
   /:
     url: "https://author-p130360-e1272151.adobeaemcloud.com/bin/franklin.delivery/adobe-rnd/aem-boilerplate-xwalk/main"
@@ -2179,3 +2180,13 @@ data-styled.g11[id="LinkButton-sc-1v6zkmg-0"]{content:"iwmTUC,"}/*!sc*/
 </html>
 
 >>>>>>> 6d0772c (Add files via upload)
+=======
+mountpoints:
+  /: https://aftia.sharepoint.com/sites/devPete/Shared%20Documents/myfsiforms
+
+mountpoints:
+  /:
+    url: https://author-p8755-e1429082.adobeaemcloud.com/bin/franklin.delivery/PeterLaBelle/evidentDemo/main
+    type: "markup"
+    suffix: ".html"
+>>>>>>> 3b1fb52 (Update fstab.yaml)
